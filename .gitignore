@@ -1,0 +1,6 @@
+build/
+build*/
+_b/
+.vscode/
+CMakeLists.txt.user
+*.user

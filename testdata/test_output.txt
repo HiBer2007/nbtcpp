@@ -1,0 +1,32 @@
+
+=== Testing NBT file: K:\nbtcpp\active_players.nbt ===
+  Original SHA256: f84dda4421e8430fcd3ba23416f72e7981421732bb3c1517520f71250879cff0
+  Root: "", children: 1
+  Compression: None
+  (root had no name — assigning "Root" for round-trip)
+  [None (uncompressed)] struct OK
+  [GZip] struct OK
+  [ZLib] struct OK
+  => ALL PASSED
+
+=== Testing NBT file: K:\nbtcpp\level.dat ===
+  Original SHA256: 61ee7912c736248043ea37b8dce3c65ee4d6ec19cb5acbc329ded73ba22726ff
+  Root: "", children: 2
+  Compression: GZip
+  (root had no name — assigning "Root" for round-trip)
+  [None (uncompressed)] struct OK
+  [GZip] struct OK
+  [ZLib] struct OK
+  => ALL PASSED
+
+=== Testing MCA file: K:\nbtcpp\r.0.5.mca ===
+  Original SHA256: 9856b17027c2414eaade559dc2d2b51aa046834ca78fc15281116df70019f5bc
+  Chunks: 241
+  Reloaded chunks: 241
+  Chunks compared: 241
+  Saved SHA256: 9856b17027c2414eaade559dc2d2b51aa046834ca78fc15281116df70019f5bc
+  Binary SHA256: MATCH
+  => STRUCTURE PASSED
+
+========================================
+All tests PASSED.
